@@ -1,0 +1,134 @@
+{
+  "theme": "light",
+  "design_philosophy": "High-end editorial (The New Yorker meets modern civic digital product design). Premium, human, credible, spacious. Emphasis on kinetic typography, asymmetric grid layouts, strict alignment, and purposeful negative space to avoid the 'AI Slop' aesthetic.",
+  "colors": {
+    "background_primary": "#F7F5F0",
+    "background_secondary": "#ECEAE4",
+    "background_dark": "#151515",
+    "text_primary": "#171717",
+    "text_secondary": "#4A4A4A",
+    "text_light": "#F7F5F0",
+    "accent": "#C42021",
+    "border_light": "rgba(23, 23, 23, 0.1)",
+    "border_dark": "rgba(247, 245, 240, 0.15)"
+  },
+  "typography": {
+    "font_primary": "'Playfair Display', serif",
+    "font_secondary": "'Outfit', sans-serif",
+    "font_hindi": "'Noto Sans Devanagari', sans-serif",
+    "fluid_scale": {
+      "h1_hero": "clamp(64px, 8vw, 144px)",
+      "h2_section": "clamp(40px, 5vw, 72px)",
+      "h3": "clamp(24px, 3vw, 40px)",
+      "body_large": "clamp(18px, 1.5vw, 24px)",
+      "body_base": "16px",
+      "meta_labels": "12px",
+      "numerals": "clamp(80px, 10vw, 160px)"
+    },
+    "rules": {
+      "headings": "Tracking tight (-0.02em), Leading none (1.1). Use Playfair Display.",
+      "ui_elements": "Tracking wide (0.1em), Uppercase for small meta labels. Use Outfit.",
+      "hindi": "Optically align Noto Sans Devanagari line-heights to match Latin descenders/ascenders."
+    }
+  },
+  "spacing_system": {
+    "section_y": "py-24 md:py-32 lg:py-40",
+    "gap_standard": "gap-8 md:gap-12",
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "grid_behavior": "Use CSS Grid with un-equal column spans (e.g., 5:7 split) over simple equal flexboxes to create editorial tension."
+  },
+  "motion": {
+    "libraries": ["framer-motion", "lenis"],
+    "scroll": "Lenis smooth momentum scrolling with low friction.",
+    "reveal": "Masked line-by-line reveal on load for Hero headings. Use intersection observers for scroll triggers. Easing: [0.76, 0, 0.24, 1] (custom cubic-bezier).",
+    "hover": "Image scale 1.05 with overflow-hidden on container. Slow transition (0.8s)."
+  },
+  "sections_breakdown": {
+    "header": {
+      "layout": "Sticky top, flex justify-between, items-center. glassmorphism background.",
+      "style": "backdrop-blur-xl bg-[#F7F5F0]/80 border-b border-[#171717]/10. Dark mode adaptation for dark sections.",
+      "elements": "Candidate Mark (Logo), Navigation, EN|HI switcher, Join CTA."
+    },
+    "hero": {
+      "layout": "Full-bleed 100svh. Relative positioning.",
+      "style": "16:9 candidate photo background with directional dark gradient overlay (from black/60 bottom to transparent top).",
+      "elements": "Bottom-left alignment with 10vh offset. Headline: 'Sanjay Sharma / संजय शर्मा'. Dual pill-shaped CTAs (Primary dark, Secondary outline)."
+    },
+    "identity_strip": {
+      "layout": "4-column grid (grid-cols-1 sm:grid-cols-2 lg:grid-cols-4).",
+      "style": "bg-[#171717] text-[#F7F5F0] py-8 border-b border-[#F7F5F0]/20.",
+      "elements": "Constituency, Election, Election Year, Official Status. Outfit font, uppercase, wide tracking."
+    },
+    "about": {
+      "layout": "Asymmetric 12-column grid. col-span-5 for portrait, col-span-7 for biography.",
+      "style": "bg-[#F7F5F0] py-32.",
+      "elements": "1:1 square portrait on left with crisp edges. Biography text using body_large fluid typography. Hanging indents for quotes."
+    },
+    "priority_system": {
+      "layout": "Interactive editorial accordion. 4 full-width rows.",
+      "style": "Border-top on each row. border-[#171717]/20.",
+      "elements": "Large display numerals 01-04 (Playfair Display). Expand one/collapse others. Revealed content includes a media slot and descriptive text."
+    },
+    "public_record": {
+      "layout": "Timeline/metric dense grid. High contrast data visualization.",
+      "style": "bg-[#ECEAE4]",
+      "elements": "Large metric numbers. Labels in uppercase."
+    },
+    "gallery": {
+      "layout": "3-column masonry grid (columns-1 md:columns-2 lg:columns-3 gap-6).",
+      "style": "bg-[#F7F5F0]",
+      "elements": "Hover zoom on images + bottom-left caption overlay. Full-screen accessible lightbox on click."
+    },
+    "marquee": {
+      "layout": "Full width overflow-hidden.",
+      "style": "bg-[#C42021] text-[#F7F5F0] py-4",
+      "elements": "Slow kinetic typography ribbon. 'PROGRESS FOR ALL • ALL FOR PROGRESS •'"
+    },
+    "contact": {
+      "layout": "Massive grid layout. High-contrast dark.",
+      "style": "bg-[#151515] text-[#F7F5F0] py-32",
+      "elements": "Huge typography links for Phone, Email, WhatsApp. No traditional input form, just direct action triggers."
+    },
+    "footer": {
+      "layout": "Multi-column bottom. 4 columns.",
+      "style": "bg-[#171717] text-[#F7F5F0]/60 text-sm py-12 border-t border-[#F7F5F0]/10",
+      "elements": "Sitemap, Social, WCAG AA declaration, Copyright."
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_portrait": {
+        "url": "https://images.unsplash.com/photo-1728162800252-b65d0548efea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjBwb2xpdGljaWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzg3ODM1NDY0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Mature male candidate looking forward confidently."
+      },
+      "about_portrait": {
+        "url": "https://images.unsplash.com/photo-1627755060795-c2dd207f7e46?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBwb2xpdGljaWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzg3ODM1NDY0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Square portrait for About section."
+      },
+      "gallery_trees": {
+        "url": "https://images.unsplash.com/photo-1598335624134-5bceb5de202d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHw0fHxwbGFudGluZyUyMHRyZWVzJTIwbmF0dXJlfGVufDB8fHx8MTc4NzgzNTQ2NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Tree planting initiative."
+      },
+      "gallery_health": {
+        "url": "https://images.unsplash.com/photo-1779006277040-67543ea167b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxoZWFsdGhjYXJlJTIwZG9jdG9yJTIwcGF0aWVudCUyMGluZGlhfGVufDB8fHx8MTc4NzgzNTQ2NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Healthcare outreach."
+      },
+      "gallery_education": {
+        "url": "https://images.unsplash.com/photo-1524069290683-0457abfe42c3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjaGlsZHJlbiUyMGluZGlhfGVufDB8fHx8MTc4NzgzNTQ2NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Children's education initiative."
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "You MUST strictly follow the color palette. Do not invent arbitrary colors or gradients. Use solid colors and contrast.",
+    "Implement the bilingual text rigidly. Always display both languages logically, or wrap translation toggling context in i18n structure.",
+    "Use Framer Motion to create the kinetic line-by-line reveal on the hero headline: `overflow: hidden` on text wrappers, `y: '100%'` to `y: 0` staggered transition.",
+    "No generic bootstrap cards. Use CSS Grid for the 5:7 split in the About section.",
+    "The sticky header background must use glassmorphism (backdrop-blur) and NOT be completely transparent.",
+    "Install `lenis` for smooth scrolling (via `@studio-freight/react-lenis`).",
+    "Install `framer-motion` for interactions.",
+    "Make sure every interactive element (buttons, accordions, links) has a `data-testid` attribute (e.g., `data-testid='hero-join-btn'`).",
+    "Never center-align large blocks of text. Left-align text to maintain the strict editorial grid.",
+    "Avoid using any emojis (🤖💭💡 etc.) in the UI."
+  ]
+}
